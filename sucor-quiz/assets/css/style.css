@@ -727,6 +727,9 @@
     .btn-result {
         min-height: 50px;
     }
+    .disclaimer {
+        max-width: 80%;
+    }
 }
 @media (max-height: 810px) {
     .result-buttons {
@@ -735,13 +738,35 @@
     .btn-result {
         min-height: 45px;
     }
+    .disclaimer {
+        max-width: 80%;
+    }
 }
 @media (max-height: 700px) {
     .result-buttons {
-        bottom: 3vh;
+        bottom: 6vh;
     }
     .btn-result {
         min-height: 35px;
+    }
+    .swipe-hint-mobile {
+        bottom: 2vh;
+    }
+    .disclaimer {
+        gap: 2px;
+        max-width: 90%;
+    }
+    .disclaimer .first-text {
+        font-size: 4px;
+    }
+    .disclaimer .second-text {
+        font-size: 5px;
+    }
+}
+@media (max-height: 668px) {
+    .btn-result {
+        min-height: 28px;
+        font-size: .6rem;
     }
 }
 
@@ -879,6 +904,9 @@
     .quiz-header {
       top: 5vh;
     }
+      .question {
+          max-width: 650px;
+      }
     .question p {
       font-size: 2.2rem;
       margin-bottom: 1.2rem;
@@ -890,7 +918,7 @@
     }
     .option-btn {
       height: 58px;
-        width: 75%;
+        width: 60%;
       font-size: 0.9rem;
       padding: 1rem 1.2rem;
         background-image: url(../svg/option-bg-mobile.svg)!important;
