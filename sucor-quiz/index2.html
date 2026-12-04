@@ -716,23 +716,29 @@
   //  LAYOUT
   // ═══════════════════════════════════════════════════════════════
   function adjustResultLayout() {
-    const s1 = document.getElementById('resultSlide1');
-    const s2 = document.getElementById('resultSlide2');
+    const s1   = document.getElementById('resultSlide1');
+    const s2   = document.getElementById('resultSlide2');
     const btns = document.getElementById('resultButtons');
     const disc = document.querySelector('#resultMode .disclaimer');
     const ret  = document.querySelector('#resultMode .btn-retake-small');
-    if (!s1 || !s2 || !btns || !disc || !ret) return;
+
+    // retake TIDAK wajib — boleh null
+    if (!s1 || !s2 || !btns || !disc) return;
 
     if (isDesktopViewport()) {
       if (btns.parentElement !== s1) {
-        s1.appendChild(btns); s1.appendChild(disc); s1.appendChild(ret);
+        s1.appendChild(btns);
+        s1.appendChild(disc);
+        if (ret) s1.appendChild(ret);
       }
     } else {
       if (btns.parentElement !== s2) {
-        s2.appendChild(btns); s2.appendChild(disc); s2.appendChild(ret);
+        s2.appendChild(btns);
+        s2.appendChild(disc);
+        if (ret) s2.appendChild(ret);
       }
     }
-  }
+}
 
   // ═══════════════════════════════════════════════════════════════
   //  DISPLAY RESULT

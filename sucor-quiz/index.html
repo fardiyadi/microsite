@@ -628,23 +628,24 @@
     const resultButtons = document.getElementById('resultButtons');
     const disclaimer = document.querySelector('#resultMode .disclaimer');
     const retakeBtn = document.querySelector('#resultMode .btn-retake-small');
-    if (!slide1 || !slide2 || !resultButtons || !disclaimer || !retakeBtn) return;
+
+    // ⚠️ retakeBtn TIDAK wajib — boleh null
+    if (!slide1 || !slide2 || !resultButtons || !disclaimer) return;
 
     if (isDesktopViewport()) {
       if (resultButtons.parentElement !== slide1) {
         slide1.appendChild(resultButtons);
         slide1.appendChild(disclaimer);
-        slide1.appendChild(retakeBtn);
+        if (retakeBtn) slide1.appendChild(retakeBtn);   // guard
       }
     } else {
       if (resultButtons.parentElement !== slide2) {
         slide2.appendChild(resultButtons);
         slide2.appendChild(disclaimer);
-        slide2.appendChild(retakeBtn);
+        if (retakeBtn) slide2.appendChild(retakeBtn);   // guard
       }
     }
-  }
-
+}
   function displayResult(t) {
     const d = resultData[t];
 
