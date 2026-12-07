@@ -5,16 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
 
     <!-- SEO -->
-    <title>Kuis Kepribadian – Temukan Dirimu | F.Y.I Type</title>
-    <meta name="description" content="Ikuti kuis kepribadian F.Y.I Type dari Sucorinvest dan temukan profil risiko investasimu. Kenali dirimu dalam 7 pertanyaan singkat.">
+    <title>FYI Type: Temukan Profil Investasimu dalam Karakter Catur!</title>
+    <meta name="description" content="Setiap profil investasi punya karakter tersendiri. Yuk, jawab quiz FYI Type dari Sucor AM dan temukan representasinya dalam bidak catur!">
     <link rel="canonical" href="https://findyourinvestingtype.com/">
+    <meta name="keywords" content="FYI Type, Find Your Investing Type, Sucor AM, Sucor Asset Management, profil risiko investasi">
     <meta name="robots" content="index, follow, max-image-preview:large">
 
     <!-- Open Graph  -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://findyourinvestingtype.com/">
-    <meta property="og:title" content="Kuis Kepribadian – Temukan Dirimu | F.Y.I Type">
-    <meta property="og:description" content="Setiap investor punya strategi berbeda. Mainkan kuis F.Y.I Type dan kenali profil risiko investasimu.">
+    <meta property="og:title" content="FYI Type: Temukan Profil Investasimu dalam Karakter Catur!">
+    <meta property="og:description" content="Setiap profil investasi punya karakter tersendiri. Yuk, jawab quiz FYI Type dari Sucor AM dan temukan representasinya dalam bidak catur!">
     <meta property="og:image" content="assets/img/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -23,8 +24,8 @@
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Kuis Kepribadian – Temukan Dirimu">
-    <meta name="twitter:description" content="Mainkan F.Y.I Type dan kenali profil risiko investasimu dalam 7 pertanyaan.">
+    <meta name="twitter:title" content="FYI Type: Temukan Profil Investasimu dalam Karakter Catur!">
+    <meta name="twitter:description" content="Setiap profil investasi punya karakter tersendiri. Yuk, jawab quiz FYI Type dari Sucor AM dan temukan representasinya dalam bidak catur!">
     <meta name="twitter:image" content="assets/img/og-image.jpg">
     <meta name="twitter:image:alt" content="Kuis Kepribadian F.Y.I Type">
 
@@ -794,7 +795,8 @@
 
     const shareUrl  = window.location.href;
     const pieceName = character.name || 'Investor';
-    const shareText = `${userName ? userName + ', ' : ''}Hasil Kuis Kepribadianku: ${pieceName}`;
+//    const shareText = `${userName ? userName + ', ' : ''}Hasil Kuis Kepribadianku: ${pieceName}`;
+
 
     if (isMobileDevice()) {
       shareBtn.classList.add('btn-share-ig');
@@ -805,7 +807,8 @@
       shareBtn.innerHTML = 'Share ke WhatsApp';
       shareBtn.onclick = function () {
         const waText = encodeURIComponent(
-          `${shareText}\n\nMainkan F.Y.I Type dan kenali profil risiko investasimu yuk! ${shareUrl}`
+          `King, Queen, Knight, Rook, atau Pawn? Temukan bidak catur yang paling menggambarkan profil investasimu lewat FYI Type! ${shareUrl}`
+//          `${shareText}\n\nMainkan F.Y.I Type dan kenali profil risiko investasimu yuk! ${shareUrl}`
         );
         window.open(`https://wa.me/?text=${waText}`, '_blank');
         showToast('✅ Membuka WhatsApp...', true);
