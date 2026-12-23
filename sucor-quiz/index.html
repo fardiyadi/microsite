@@ -302,12 +302,37 @@
   //  - piece = nama bidak hasil
   // ═══════════════════════════════════════════════════════════════
   const resultData = {
-    A: { label: "Investment Strategy The King",   piece: "King",   score: 1 },
-    B: { label: "Investment Strategy The Pawn",   piece: "Pawn",   score: 2 },
-    C: { label: "Investment Strategy The Rook",   piece: "Rook",   score: 3 },
-    D: { label: "Investment Strategy The Knight", piece: "Knight", score: 4 },
-    E: { label: "Investment Strategy The Queen",  piece: "Queen",  score: 5 }
-  };
+      A: {
+        label: "Investment Strategy The King",
+        piece: "King",
+        score: 1,
+        landingUrl: "https://sucorwave.com/s/m7KePmwiQv"       
+      },
+      B: {
+        label: "Investment Strategy The Pawn",
+        piece: "Pawn",
+        score: 2,
+        landingUrl: "https://sucorwave.com/s/cWVcA8XUvP"       
+      },
+      C: {
+        label: "Investment Strategy The Rook",
+        piece: "Rook",
+        score: 3,
+        landingUrl: "https://sucorwave.com/s/3H7ynxZkvd"       
+      },
+      D: {
+        label: "Investment Strategy The Knight",
+        piece: "Knight",
+        score: 4,
+        landingUrl: "https://sucorwave.com/s/fXnxtDgiBY"     
+      },
+      E: {
+        label: "Investment Strategy The Queen",
+        piece: "Queen",
+        score: 5,
+        landingUrl: "https://sucorwave.com/s/7eSfrJW6Xw"     
+      }
+    };
 
   // ═══════════════════════════════════════════════════════════════
   //  SCORE → RESULT MAPPING
@@ -699,7 +724,7 @@
 
     const btnLanding1 = document.getElementById('btnLanding1');
     btnLanding1.textContent = d.label;
-    btnLanding1.href = '#';
+    btnLanding1.href = d.landingUrl || '#';
     document.getElementById('btnLanding2').href = 'https://sucorwave.com/';
 
     const shareBtn = document.getElementById('btnShareMain');

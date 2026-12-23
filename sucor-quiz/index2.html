@@ -257,6 +257,14 @@
   const CODE_TO_TYPE = {
     KING: 'A', PAWN: 'B', ROOK: 'C', KNIGHT: 'D', QUEEN: 'E'
   };
+    
+    const LANDING_URL_BY_CODE = {
+      KING:   'https://sucorwave.com/s/m7KePmwiQv',    // ← ganti URL asli King
+      PAWN:   'https://sucorwave.com/s/cWVcA8XUvP',    // ← ganti URL asli Pawn
+      ROOK:   'https://sucorwave.com/s/3H7ynxZkvd',    // ← ganti URL asli Rook
+      KNIGHT: 'https://sucorwave.com/s/fXnxtDgiBY',  // ← ganti URL asli Knight
+      QUEEN:  'https://sucorwave.com/s/7eSfrJW6Xw'    // ← ganti URL asli Queen
+    };
 
   const STORAGE_KEYS = {
     PROGRESS:  'quizProgress',
@@ -767,7 +775,16 @@
     btnLanding1.textContent = character.name
       ? `Investment Strategy ${character.name}`
       : 'Investment Strategy';
-    btnLanding1.href = '#';
+
+    // Prioritas: landingUrl dari API → fallback ke map lokal → '#' (dan tombol disembunyiin)
+    const landingUrl = character.landingUrl || LANDING_URL_BY_CODE[code] || '';
+    if (landingUrl) {
+      btnLanding1.href = landingUrl;
+      btnLanding1.style.display = '';
+    } else {
+      btnLanding1.href = '#';
+      btnLanding1.style.display = 'none'; // biar nggak jadi link mati
+    }
     document.getElementById('btnLanding2').href = 'https://sucorwave.com/';
 
     const shareBtn = document.getElementById('btnShareMain');
